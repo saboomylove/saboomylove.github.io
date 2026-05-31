@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bebidas - Neko Café</title>
+
+<link rel="icon" href="gato1.ico">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#dcecff;
+    color:#243447;
+}
+
+/* HEADER */
+
+header{
+    padding:25px 70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:120px;
+}
+
+.logo-text h1{
+    font-size:42px;
+}
+
+.logo-text p{
+    color:#7eaed9;
+}
+
+/* MENU */
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#243447;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#7eaed9;
+}
+.reserve-btn{
+    background:#7eaed9;
+    color:white;
+    padding:15px 28px;
+    border-radius:18px;
+    text-decoration:none;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* TITLE */
+
+.title{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.title h2{
+    font-size:65px;
+    margin-bottom:15px;
+}
+
+.title p{
+    font-size:22px;
+}
+
+/* DRINKS */
+
+.drinks{
+    padding:20px 70px 100px;
+}
+
+.drinks-container{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:320px;
+    background:#edf6ff;
+    border-radius:35px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:28px;
+}
+
+.card-content h3{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.card-content p{
+    line-height:30px;
+    margin-bottom:20px;
+}
+
+.price{
+    font-size:24px;
+    color:#7eaed9;
+    font-weight:700;
+}
+
+/* BUTTON */
+
+.back{
+    text-align:center;
+    margin-top:60px;
+}
+
+.back a{
+    text-decoration:none;
+    background:#7eaed9;
+    color:white;
+    padding:18px 35px;
+    border-radius:18px;
+    font-weight:600;
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">
+<img src="logo/gato1.png">
+<div class="logo-text">
+<h1>NEKO CAFE</h1>
+<p>cafetería</p>
+</div>
+</div>
+<nav>
+<ul>
+<li><a href="index.html">INICIO</a></li>
+<li><a href="menu.html">MENÚ</a></li>
+<li><a href="sobre.html">NOSOTROS</a></li>
+<li><a href="gatos.html">GATOS</a></li>
+<li><a href="galeria.html">GALERÍA</a></li>
+<li><a href="contacto.html">CONTACTOS</a></li>
+<li><a href="ayuda.html">AYUDA Y DONACIONES</a></li>
+</ul>
+</nav>
+<a href="reserva.html" class="reserve-btn">RESERVA TU VISITA</a>
+</header>
+<section class="title">
+<h2>Bebidas</h2>
+<p>
+Disfruta nuestras bebidas especiales mientras convives con nuestros gatos.
+</p>
+</section>
+<section class="drinks">
+<div class="drinks-container">
+<div class="card">
+<img src="bebidas/bebida1.jpeg">
+<div class="card-content">
+<h3>Latte Neko</h3>
+<p>
+Café latte cremoso con arte de gatito en la espuma.
+</p>
+<div class="price">$85</div>
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="bebidas/bebida2.jpeg">
+
+<div class="card-content">
+
+<h3>latte frio-té negro frio</h3>
+
+<p>
+Un te-latte frío suave y cremoso coronado con un pequeño gatito esponjoso recién salido de las nubes.
+</p>
+
+<div class="price">$95</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="bebidas/pusheen.jpg">
+
+<div class="card-content">
+
+<h3>botella de pusheen</h3>
+
+<p>
+botella soda de durazno con logotipo del gato pusheen
+</p>
+
+<div class="price">$80</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="bebidas/hello kity.jpg">
+
+<div class="card-content">
+
+<h3>Hello Kitty Blossom Drinks</h3>
+
+<p>
+Una colección de bebidas dulces y cremosas inspiradas en tardes suaves de primavera. Preparadas con leche fría, sabores frutales y crema batida ligera, cada vaso está decorado con delicadas flores y una pequeña galleta de Hello Kitty que vuelve cada bebida tan adorable como inolvidable.
+</p>
+
+<div class="price">$90</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="bebidas/cafe.jpg">
+<div class="card-content">
+
+<h3>Strawberry Cloud Latte</h3>
+
+<p>
+Una bebida suave y cremosa con delicadas notas de fresa y vainilla, servida en una taza inspirada en nubes esponjosas. Coronada por dos pequeños gatitos de espuma que descansan sobre una capa ligera y aterciopelada, cada sorbo combina dulzura, calidez y un toque de ternura.
+</p>
+
+<div class="price">$100</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="bebidas/latte.jpg">
+
+<div class="card-content">
+
+<h3>Peach Milk Tea</h3>
+
+<p>
+Bebida suave y cremosa elaborada con té y leche fresca, combinada con delicadas notas de durazno que aportan un sabor dulce y refrescante. Su textura ligera y aterciopelada la convierte en una opción perfecta para disfrutar en cualquier momento del día.
+</p>
+
+<div class="price">$75</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="back">
+
+<a href="menu.html">⬅ VOLVER AL MENÚ</a>
+
+</div>
+
+</section>
+
+</body>
+</html>

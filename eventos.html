@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eventos - Neko Café</title>
+<link rel="icon" href="gato1.ico">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#dcecff;
+    color:#243447;
+}
+
+header{
+    padding:25px 70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:120px;
+}
+
+.logo-text h1{
+    font-size:42px;
+}
+
+.logo-text p{
+    color:#7eaed9;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#243447;
+    font-weight:600;
+}
+nav ul li a:hover{
+    color:#7eaed9;
+}
+.reserve-btn{
+    background:#7eaed9;
+    color:white;
+    padding:15px 28px;
+    border-radius:18px;
+    text-decoration:none;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    max-width:900px;
+    margin:auto;
+    line-height:35px;
+}
+
+.eventos{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+}
+
+.evento{
+    background:#edf6ff;
+    border-radius:25px;
+    overflow:hidden;
+    margin-bottom:40px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.evento img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.info{
+    padding:30px;
+}
+
+.info h2{
+    margin-bottom:15px;
+    color:#7eaed9;
+}
+
+.info p{
+    line-height:30px;
+}
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    text-decoration:none;
+    background:#7eaed9;
+    color:white;
+    padding:15px 30px;
+    border-radius:15px;
+    font-weight:600;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="logo/gato1.png">
+
+<div class="logo-text">
+<h1>NEKO CAFE</h1>
+<p>CAFETERÍA</p>
+
+</div>
+
+</div>
+
+<nav>
+
+<ul>
+<li><a href="index.html">INICIO</a></li>
+<li><a href="menu.html">MENÚ</a></li>
+<li><a href="sobre.html">NOSOTROS</a></li>
+<li><a href="gatos.html">GATOS</a></li>
+<li><a href="galeria.html">GALERÍA</a></li>
+<li><a href="contacto.html">CONTACTOS</a></li>
+<li><a href="ayuda.html">AYUDA Y DONACIONES</a></li>
+</ul>
+</nav>
+<a href="reserva.html" class="reserve-btn">RESERVA TU VISITA</a>
+</header>
+
+<section class="hero">
+
+<h1>Eventos Especiales</h1>
+
+<p>
+En Neko Café realizamos actividades para que nuestros visitantes convivan con los gatos y conozcan más sobre la adopción responsable.
+</p>
+
+</section>
+
+<section class="eventos">
+
+<div class="evento">
+
+<img src="gatos/gatoh.jpg">
+
+<div class="info">
+
+<h2>Jornada de Adopción</h2>
+
+<p>
+Evento especial donde los visitantes pueden conocer a los gatos disponibles para adopción y recibir información sobre el proceso de adopción responsable.
+</p>
+
+</div>
+
+</div>
+
+<div class="evento">
+
+<img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205">
+
+<div class="info">
+
+<h2>Tarde de Convivencia</h2>
+
+<p>
+Una tarde dedicada a convivir con los gatos mientras disfrutas de bebidas, postres y un ambiente relajante.
+</p>
+
+</div>
+
+</div>
+
+<div class="evento">
+
+<img src="gatos/gatoi.jpg">
+
+<div class="info">
+
+<h2>Cumpleaños de Rescate</h2>
+
+<p>
+Celebramos el aniversario de los gatos rescatados que forman parte de nuestra familia, compartiendo actividades y sorpresas con los visitantes.
+</p>
+
+</div>
+
+<div>
+<a href="galeria.html" class="btn">⬅ Volver a Galeria</a>
+</div>
+
+</section>
+
+</body>
+</html>

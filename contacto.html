@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto - Neko Café</title>
+<link rel="icon" href="gato1.ico">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+body{
+    background:#dcecff;
+    color:#243447;
+    overflow-x:hidden;
+}
+/* HEADER */
+header{
+    padding:25px 70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+.logo img{
+    width:120px;
+}
+.logo-text h1{
+    font-size:42px;
+}
+.logo-text p{
+    color:#7eaed9;
+}
+/* MENU */
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+nav ul li a{
+    text-decoration:none;
+    color:#243447;
+    font-weight:600;
+    transition:0.3s;
+}
+nav ul li a:hover{
+    color:#7eaed9;
+}
+.reserve-btn{
+    background:#7eaed9;
+    color:white;
+    padding:15px 28px;
+    border-radius:18px;
+    text-decoration:none;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:70px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-top:15px;
+}
+
+.contact-container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.info{
+    background:#edf6ff;
+    padding:35px;
+    border-radius:25px;
+}
+
+.info h2{
+    color:#7eaed9;
+    margin-bottom:20px;
+}
+
+.info p{
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+.formulario{
+    background:#edf6ff;
+    padding:35px;
+    border-radius:25px;
+}
+
+.formulario h2{
+    color:#7eaed9;
+    margin-bottom:20px;
+}
+
+input, textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+}
+
+textarea{
+    height:150px;
+    resize:none;
+}
+
+button{
+    background:#7eaed9;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+.redes{
+    margin-top:25px;
+}
+
+.redes a{
+    display:block;
+    text-decoration:none;
+    color:#243447;
+    margin-bottom:10px;
+    font-weight:500;
+}
+
+</style>
+</head>
+<body>
+<header>
+<div class="logo">
+<img src="logo/gato1.png">
+<div class="logo-text">
+<h1>NEKO CAFE</h1>
+<p>MENÚ</p>
+</div>
+</div>
+<nav>
+<ul>
+<li><a href="index.html">INICIO</a></li>
+<li><a href="menu.html">MENÚ</a></li>
+<li><a href="sobre.html">NOSOTROS</a></li>
+<li><a href="gatos.html">GATOS</a></li>
+<li><a href="galeria.html">GALERÍA</a></li>
+<li><a href="contacto.html">CONTACTOS</a></li>
+<li><a href="ayuda.html">AYUDA Y DONACIONES</a></li>
+</ul>
+</nav>
+<a href="reserva.html" class="reserve-btn">RESERVA TU VISITA</a>
+</header>
+
+<section class="hero">
+
+<h1>Contáctanos</h1>
+
+<p>
+Estamos aquí para ayudarte y responder cualquier duda que tengas.
+</p>
+
+</section>
+
+<section class="contact-container">
+
+<div class="info">
+
+<h2>Información de Contacto</h2>
+
+<p><strong>Teléfono:</strong> (644) 123-4567</p>
+
+<p><strong>Correo:</strong> nekocafe@gmail.com</p>
+
+<p><strong>Dirección:</strong> Calle de los Gatos #123, Centro, Ciudad Obregón, Sonora.</p>
+
+<div class="redes">
+
+<h2>Redes Sociales</h2>
+
+<a href="#">Facebook: Neko Café</a>
+
+<a href="#">Instagram: @NekoCafeOficial</a>
+
+<a href="#">TikTok: @Neko0Cafe</a>
+
+<a href="#">X: @NekoCafe</a>
+
+</div>
+
+</div>
+
+<div class="formulario">
+
+<h2>Formulario de Contacto</h2>
+
+<form>
+
+<input type="text" placeholder="Nombre completo" required>
+
+<input type="email" placeholder="Correo electrónico" required>
+
+<input type="text" placeholder="Asunto" required>
+
+<textarea placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+<button type="submit">Enviar Mensaje</button>
+
+</form>
+
+</div>
+
+</section>
+
+</body>
+</html>

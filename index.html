@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>inicio - Neko Café</title>
+<link rel="icon" href="gato1.ico">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+body{
+    background:#dcecff;
+    color:#243447;
+    overflow-x:hidden;
+}
+/* HEADER */
+header{
+    padding:25px 70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+.logo img{
+    width:120px;
+}
+.logo-text h1{
+    font-size:42px;
+}
+.logo-text p{
+    color:#7eaed9;
+}
+/* MENU */
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+nav ul li a{
+    text-decoration:none;
+    color:#243447;
+    font-weight:600;
+    transition:0.3s;
+}
+nav ul li a:hover{
+    color:#7eaed9;
+}
+.reserve-btn{
+    background:#7eaed9;
+    color:white;
+    padding:15px 28px;
+    border-radius:18px;
+    text-decoration:none;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+/* HERO */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:40px 70px;
+    gap:50px;
+}
+.hero-text{
+    width:50%;
+}
+.hero-text h2{
+    font-size:85px;
+    line-height:95px;
+    color:#243447;
+}
+.hero-text span{
+    color:#7eaed9;
+}
+.hero-text p{
+    margin-top:30px;
+    font-size:24px;
+    line-height:40px;
+    width:90%;
+}
+.buttons{
+    margin-top:40px;
+    display:flex;
+    gap:25px;
+}
+.menu-btn{
+    border:2px solid #7eaed9;
+    background:#ffffff;
+    color:#2b3a4a;
+    padding:18px 35px;
+    border-radius:18px;
+    text-decoration:none;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.menu-btn:hover {
+    border:2px solid #7eaed9;
+    background-color: #f9e399;
+    color: #2b3a4a;
+}
+
+.cat-btn{
+    border:2px solid #7eaed9;
+    color:#2b3a4a;
+    padding:18px 35px;
+    border-radius:18px;
+    text-decoration:none;
+    font-weight:600;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+.cat-btn:hover {
+    background-color: #f9e399;
+    color: #2b3a4a;
+}
+/* IMAGE */
+.hero-image{
+    width:50%;
+    position:relative;
+}
+.hero-image img{
+    width:100%;
+    border-radius:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+/* VIDEO */
+.video-section{
+    margin:20px 70px;
+    background:#edf6ff;
+    border-radius:35px;
+    padding:30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:30px;
+
+}
+.video-text{
+    width:35%;
+}
+
+.video-text h3{
+    font-size:38px;
+    margin-bottom:15px;
+    color:#243447;
+}
+.video-text p{
+    font-size:19px;
+    line-height:34px;
+}
+.video video{
+    width:550px;
+    border-radius:25px;
+}
+/* INFO CARDS */
+.info{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    padding:40px 70px 70px;
+}
+.card{
+    width:220px;
+    background:#edf6ff;
+    padding:30px 20px;
+    border-radius:25px;
+    text-align:center;
+    font-size:18px;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-8px);
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">
+<img src="logo/gato1.png">
+</a>
+<div class="logo-text">
+<h1>NEKO CAFE</h1>
+<p>INICIO</p>
+</div>
+</div>
+<nav>
+<ul>
+<li><a href="index.html">INICIO</a></li>
+<li><a href="menu.html">MENÚ</a></li>
+<li><a href="sobre.html">NOSOTROS</a></li>
+<li><a href="gatos.html">GATOS</a></li>
+<li><a href="galeria.html">GALERÍA</a></li>
+<li><a href="contacto.html">CONTACTOS</a></li>
+<li><a href="ayuda.html">AYUDA Y DONACIONES</a></li>
+</ul>
+</nav>
+<a href="reserva.html" class="reserve-btn">RESERVA TU VISITA</a>
+</header>
+<section class="hero">
+<div class="hero-text">
+<h2>
+Bienvenido a <br>
+<span>NEKO CAFÉ</span>
+</h2>
+<p>
+Disfruta un café delicioso mientras convives con nuestros gatos y ayudas a que más peluditos encuentren un hogar lleno de amor.
+</p>
+<div class="buttons">
+<a href="menu.html" class="menu-btn">VER MENÚ</a>
+<a href="gatos.html" class="cat-btn">CONOCE A LOS GATOS</a>
+</div>
+</div>
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1511044568932-338cba0ad803?q=80&w=1200&auto=format&fit=crop">
+</div>
+</section>
+<section class="video-section">
+<div class="video-text">
+<h3>CONOCE NEKO CAFÉ</h3>
+<p>
+Mira nuestro video promocional y descubre todo lo que tenemos para ti y nuestros gatos.
+</p>
+</div>
+<div class="video">
+<video controls autoplay muted loop>
+<source src="video/video promocional (2).mp4" type="video/mp4">
+</video>
+</div>
+</section>
+<section class="info">
+<div class="card">
+Café y postres deliciosos
+</div>
+<div class="card">
+Convivencia con gatos
+</div>
+<div class="card">
+Adopción responsable
+</div>
+<div class="card">
+Ayudas a su bienestar
+</div>
+<div class="card">
+Cada visita mejora sus vidas
+</div>
+</section>
+</body>
+</html>

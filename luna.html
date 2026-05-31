@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Luna - Neko Café</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#dcecff;
+    color:#243447;
+}
+
+/* HEADER */
+
+header{
+    padding:25px 70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:120px;
+}
+
+.logo-text h1{
+    font-size:42px;
+}
+
+.logo-text p{
+    color:#7eaed9;
+    letter-spacing:3px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#243447;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#7eaed9;
+}
+.reserve-btn{
+    background:#7eaed9;
+    color:white;
+    padding:15px 28px;
+    border-radius:18px;
+    text-decoration:none;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* CONTENIDO */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    margin-top:40px;
+    margin-bottom:80px;
+
+    display:flex;
+    gap:50px;
+    align-items:center;
+}
+
+.container img{
+    width:450px;
+    border-radius:30px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.info{
+    flex:1;
+}
+
+.info h1{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.info p{
+    font-size:22px;
+    line-height:38px;
+    margin-bottom:20px;
+}
+
+.data{
+    background:#edf6ff;
+    padding:25px;
+    border-radius:25px;
+    margin-top:25px;
+}
+
+.data h2{
+    margin-bottom:15px;
+    color:#7eaed9;
+}
+
+.data p{
+    margin-bottom:10px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    text-decoration:none;
+    background:#7eaed9;
+    color:white;
+    padding:15px 30px;
+    border-radius:15px;
+    font-weight:600;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="logo/gato1.png">
+
+<div class="logo-text">
+<h1>NEKO CAFE</h1>
+<p>CAFETERÍA</p>
+</div>
+
+</div>
+
+<nav>
+
+<ul>
+<li><a href="index.html">INICIO</a></li>
+<li><a href="menu.html">MENÚ</a></li>
+<li><a href="sobre.html">NOSOTROS</a></li>
+<li><a href="gatos.html">GATOS</a></li>
+<li><a href="galeria.html">GALERÍA</a></li>
+<li><a href="contacto.html">CONTACTOS</a></li>
+<li><a href="ayuda.html">AYUDA Y DONACIONES</a></li>
+</ul>
+</nav>
+<a href="reserva.html" class="reserve-btn">RESERVA TU VISITA</a>
+</header>
+
+<section class="container">
+
+<img src="gatos/gatoa.jpg">
+
+<div class="info">
+
+<h1>Luna</h1>
+
+<p>
+Luna es una gatita muy juguetona y curiosa. Le encanta convivir con los visitantes del café, perseguir juguetes y descansar cerca de las ventanas. Siempre busca compañía y disfruta recibir caricias.
+</p>
+
+<div class="data">
+
+<h2>Información de Luna</h2>
+
+<p>Edad: 1 año</p>
+<p>Personalidad: Cariñosa y activa</p>
+<p>Estado: Disponible para adopción</p>
+<p>Comida favorita: Pollo</p>
+<p>Le gusta: Jugar con pelotas y plumas</p>
+
+</div>
+
+<a href="gatos.html" class="btn">⬅ Volver a Gatos</a>
+
+</div>
+
+</section>
+
+</body>
+</html>

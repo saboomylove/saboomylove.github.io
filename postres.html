@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Postres - Neko Café</title>
+<link rel="icon" href="gato1.ico">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+body{
+    background:#dcecff;
+    color:#243447;
+}
+
+/* HEADER */
+
+header{
+    padding:25px 70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:120px;
+}
+
+.logo-text h1{
+    font-size:42px;
+}
+
+.logo-text p{
+    color:#7eaed9;
+}
+
+/* MENU */
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#243447;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#7eaed9;
+}
+.reserve-btn{
+    background:#7eaed9;
+    color:white;
+    padding:15px 28px;
+    border-radius:18px;
+    text-decoration:none;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+
+/* TITLE */
+
+.title{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.title h2{
+    font-size:65px;
+    margin-bottom:15px;
+}
+
+.title p{
+    font-size:22px;
+}
+
+/* DESSERTS */
+
+.desserts{
+    padding:20px 70px 100px;
+}
+
+.desserts-container{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:320px;
+    background:#edf6ff;
+    border-radius:35px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:28px;
+}
+
+.card-content h3{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.card-content p{
+    line-height:30px;
+    margin-bottom:20px;
+}
+
+.price{
+    font-size:24px;
+    color:#7eaed9;
+    font-weight:700;
+}
+
+/* BUTTON */
+
+.back{
+    text-align:center;
+    margin-top:60px;
+}
+
+.back a{
+    text-decoration:none;
+    background:#7eaed9;
+    color:white;
+    padding:18px 35px;
+    border-radius:18px;
+    font-weight:600;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="logo/gato1.png">
+
+<div class="logo-text">
+<h1>NEKO CAFE</h1>
+<p>cafetería</p>
+</div>
+
+</div>
+
+<nav>
+
+<ul>
+<li><a href="index.html">INICIO</a></li>
+<li><a href="menu.html">MENÚ</a></li>
+<li><a href="sobre.html">NOSOTROS</a></li>
+<li><a href="gatos.html">GATOS</a></li>
+<li><a href="galeria.html">GALERÍA</a></li>
+<li><a href="contacto.html">CONTACTOS</a></li>
+<li><a href="ayuda.html">AYUDA Y DONACIONES</a></li>
+</ul>
+</nav>
+<a href="reserva.html" class="reserve-btn">RESERVA TU VISITA</a>
+</header>
+
+<section class="title">
+
+<h2>Postres</h2>
+
+<p>
+Disfruta nuestros deliciosos postres temáticos mientras convives con nuestros gatos.
+</p>
+
+</section>
+
+<section class="desserts">
+
+<div class="desserts-container">
+
+<div class="card">
+
+<img src="postres/bollos.jpeg">
+
+<div class="card-content">
+
+<h3>cupcakes</h3>
+
+<p>
+cupcakes suaves con crema dulce y decoracion de gatitos chocolate.
+</p>
+
+<div class="price">$35</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="postres/galletas.jpeg">
+
+<div class="card-content">
+
+<h3>Galletas Michi</h3>
+
+<p>
+Galletas con forma de gato decoradas con glaseado de colores.
+</p>
+
+<div class="price">$40</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="postres/palitos.jpeg">
+
+<div class="card-content">
+
+<h3>Cat Paw Sticks Deluxe</h3>
+
+<p>
+Palitos artesanales cubiertos de chocolate premium y decorados con tiernas huellitas de chocolate. Perfectos para acompañar tu bebida favorita y darle un toque dulce y adorable a tu día.
+</p>
+
+<div class="price">$35</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="postres/torta.jpeg">
+
+<div class="card-content">
+
+<h3>Berry Neko Shortcake</h3>
+
+<p>
+Esponjoso pastel relleno de crema suave y fresas frescas, decorado con un adorable diseño de gatito kawaii y un delicado toque de cacao. Un postre dulce, tierno y lleno de encanto japonés
+</p>
+
+<div class="price">$65</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="postres/crossant.jpeg">
+
+<div class="card-content">
+
+<h3>Croissant Neko Supreme</h3>
+
+<p>
+Crujiente croissant relleno de crema pastelera suave y dulce, coronado con un glaseado de chocolate que forma la carita de un adorable gatito. Un postre irresistible que combina la textura hojaldrada del croissant con el sabor dulce y tierno de la crema, perfecto para disfrutar en cualquier momento del día.
+</p>
+
+<div class="price">$65</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="postres/macaron gato.jpeg">
+
+<div class="card-content">
+
+<h3>Kuma Clouds</h3>
+
+<p>
+Macarons suaves y delicados con diseños de ositos adorables y relleno cremoso artesanal.
+</p>
+
+<div class="price">$25</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="back">
+
+<a href="menu.html">⬅ VOLVER AL MENÚ</a>
+
+</div>
+
+</section>
+
+</body>
+</html>

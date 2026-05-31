@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comidas - Neko Café</title>
+<link rel="icon" href="gato1.ico">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#dcecff;
+    color:#243447;
+}
+
+/* HEADER */
+
+header{
+    padding:25px 70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:120px;
+}
+
+.logo-text h1{
+    font-size:42px;
+}
+
+.logo-text p{
+    color:#7eaed9;
+}
+
+/* MENU */
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#243447;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#7eaed9;
+}
+.reserve-btn{
+    background:#7eaed9;
+    color:white;
+    padding:15px 28px;
+    border-radius:18px;
+    text-decoration:none;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* TITLE */
+
+.title{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.title h2{
+    font-size:65px;
+    margin-bottom:15px;
+}
+
+.title p{
+    font-size:22px;
+}
+
+/* FOOD */
+
+.food{
+    padding:20px 70px 100px;
+}
+
+.food-container{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:320px;
+    background:#edf6ff;
+    border-radius:35px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:28px;
+}
+
+.card-content h3{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.card-content p{
+    line-height:30px;
+    margin-bottom:20px;
+}
+
+.price{
+    font-size:24px;
+    color:#7eaed9;
+    font-weight:700;
+}
+
+/* BUTTON */
+
+.back{
+    text-align:center;
+    margin-top:60px;
+}
+
+.back a{
+    text-decoration:none;
+    background:#7eaed9;
+    color:white;
+    padding:18px 35px;
+    border-radius:18px;
+    font-weight:600;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="logo/gato1.png">
+
+<div class="logo-text">
+<h1>NEKO CAFE</h1>
+<p>cafetería</p>
+</div>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">INICIO</a></li>
+<li><a href="menu.html">MENÚ</a></li>
+<li><a href="sobre.html">NOSOTROS</a></li>
+<li><a href="gatos.html">GATOS</a></li>
+<li><a href="galeria.html">GALERÍA</a></li>
+<li><a href="contacto.html">CONTACTOS</a></li>
+<li><a href="ayuda.html">AYUDA Y DONACIONES</a></li>
+</ul>
+</nav>
+<a href="reserva.html" class="reserve-btn">RESERVA TU VISITA</a>
+</header>
+
+<section class="title">
+
+<h2>Comidas</h2>
+
+<p>
+Disfruta nuestras comidas especiales en un ambiente tranquilo junto a nuestros gatos.
+</p>
+
+</section>
+
+<section class="food">
+
+<div class="food-container">
+
+<div class="card">
+
+<img src="comidas/spagueti.jpeg">
+
+<div class="card-content">
+
+<h3>Purrfect Tomato Pasta</h3>
+
+<p>
+Espagueti en salsa de tomate italiana decorado con una adorable carita inspirada en un gatito, elaborado con detalles cremosos y un toque fresco de albahaca.
+</p>
+
+<div class="price">$120</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="comidas/hamburgesa.jpeg">
+
+<div class="card-content">
+
+<h3>Michi Deluxe</h3>
+
+<p>
+Suave pan artesanal decorado con la carita de un adorable gatito, acompañado de fresca lechuga crujiente, jugosa carne a la parrilla y queso derretido. Servida con aros de cebolla dorados, papas fritas y una guarnición cremosa de papa gratinada.
+</p>
+
+<div class="price">$90</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="comidas/camaron.jpeg">
+
+<div class="card-content">
+
+<h3>Neko Crunch</h3>
+
+<p>
+Tiernos camarones empanizados decorados como pequeños gatitos, crujientes por fuera y suaves por dentro. Cada brocheta combina sabores deliciosos con una presentación adorable que roba miradas desde el primer instante.
+</p>
+
+<div class="price">$40</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="comidas/hot cakes.jpg">
+
+<div class="card-content">
+
+<h3>Kitty Berry</h3>
+
+<p>
+Esponjosos hotcakes con forma de gatito, decorados con fresas frescas, chocolate y un toque de miel dulce. Cada pieza combina suavidad y sabor en un desayuno tan adorable como delicioso.
+</p>
+
+<div class="price">$85</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="comidas/pizza.jpg">
+
+<div class="card-content">
+
+<h3>Kitty Party</h3>
+
+<p>
+Deliciosa pizza artesanal rodeada de tiernos bordes rellenos con caritas de gatito horneadas al punto perfecto. Cubierta con queso derretido, pepperoni, tomates cherry y vegetales frescos que aportan color y sabor en cada rebanada.
+</p>
+
+<div class="price">$100</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="comidas/tostadas.jpg">
+
+<div class="card-content">
+
+<h3>Neko Morning</h3>
+
+<p>
+Tostadas artesanales con adorable diseño de gatito, acompañadas de huevo al sartén, aguacate fresco en láminas y una mezcla de frutos rojos dulces y jugosos.
+</p>
+
+<div class="price">$95</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="back">
+
+<a href="menu.html">⬅ VOLVER AL MENÚ</a>
+
+</div>
+
+</section>
+
+</body>
+</html>

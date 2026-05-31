@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gatos - Neko Café</title>
+<link rel="icon" href="gato1.ico">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#dcecff;
+    color:#243447;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+    padding:25px 70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:120px;
+}
+
+.logo-text h1{
+    font-size:42px;
+}
+
+.logo-text p{
+    color:#7eaed9;
+}
+
+/* MENU */
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#243447;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#7eaed9;
+}
+.reserve-btn{
+    background:#7eaed9;
+    color:white;
+    padding:15px 28px;
+    border-radius:18px;
+    text-decoration:none;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* TITLE */
+
+.title{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.title h2{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.title p{
+    font-size:24px;
+    width:70%;
+    margin:auto;
+    line-height:40px;
+}
+
+/* MAIN CAT */
+
+.main-cat{
+    margin:0 70px;
+    background:#edf6ff;
+    border-radius:40px;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.main-cat img{
+    width:50%;
+    height:500px;
+    object-fit:cover;
+}
+.main-cat a{
+    display:inline-block;
+    margin-bottom:25px;
+    text-decoration:none;
+    background:#7eaed9;
+    color:white;
+    padding:14px 25px;
+    border-radius:15px;
+    font-weight:600;
+}
+
+.main-info{
+    padding:50px;
+    width:50%;
+}
+
+.main-info h2{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.main-info p{
+    font-size:22px;
+    line-height:40px;
+    margin-bottom:25px;
+}
+
+.age{
+    font-size:28px;
+    color:#7eaed9;
+    font-weight:700;
+}
+
+/* SMALL CATS */
+
+.small-cats{
+    padding:80px 70px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.small-card{
+    background:#edf6ff;
+    border-radius:30px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.small-card a{
+    display:inline-block;
+    margin-bottom:25px;
+    text-decoration:none;
+    background:#7eaed9;
+    color:white;
+    padding:14px 25px;
+    border-radius:15px;
+    font-weight:600;
+}
+
+.small-card:hover{
+    transform:translateY(-10px);
+}
+
+.small-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.small-card h3{
+    margin-top:20px;
+    font-size:30px;
+}
+
+.small-card p{
+    padding:15px 20px 30px;
+    line-height:30px;
+}
+
+/* ADOPTION */
+
+.adoption{
+    margin:0 70px 80px;
+    background:#7eaed9;
+    color:white;
+    padding:60px;
+    border-radius:40px;
+    text-align:center;
+}
+
+.adoption h2{
+    font-size:55px;
+    margin-bottom:25px;
+}
+
+.adoption p{
+    font-size:24px;
+    line-height:42px;
+}
+
+</style>
+</head>
+<body>
+<header>
+<div class="logo">
+<img src="logo/gato1.png">
+<div class="logo-text">
+<h1>NEKO CAFE</h1>
+<p>GATOS</p>
+</div>
+</div>
+<nav>
+<ul>
+<li><a href="index.html">INICIO</a></li>
+<li><a href="menu.html">MENÚ</a></li>
+<li><a href="sobre.html">NOSOTROS</a></li>
+<li><a href="gatos.html">GATOS</a></li>
+<li><a href="galeria.html">GALERÍA</a></li>
+<li><a href="contacto.html">CONTACTOS</a></li>
+<li><a href="ayuda.html">AYUDA Y DONACIONES</a></li>
+</ul>
+</nav>
+<a href="reserva.html" class="reserve-btn">RESERVA TU VISITA</a>
+</header>
+<section class="title">
+<h2>Nuestros Gatos</h2>
+<p>
+Cada uno de nuestros gatos tiene una personalidad especial y está esperando encontrar una familia llena de amor.
+</p>
+</section>
+<section class="main-cat">
+<img src="gatos/gatob.jpg">
+<div class="main-info">
+<h2>Milo</h2>
+<p>
+Milo es un gato tranquilo y cariñoso que ama descansar cerca de las personas. 
+Le encanta recibir caricias y dormir en lugares cálidos mientras acompaña a los visitantes del café.
+</p>
+
+<div class="age">Edad: 2 años</div>
+<a href="milo.html">VER MÁS</a>
+</div>
+
+</section>
+
+<section class="small-cats">
+
+<div class="small-card">
+
+<img src="gatos/gatoa.jpg">
+
+<h3>Luna</h3>
+
+<p>
+Gatita juguetona y curiosa que disfruta convivir con todos.
+</p>
+<a href="luna.html">VER MÁS</a>
+</div>
+
+<div class="small-card">
+
+<img src="gatos/gatoc.jpg">
+
+<h3>Nube</h3>
+
+<p>
+Gato relajado y amigable que ama dormir y recibir cariño.
+</p>
+<a href="nube.html">VER MÁS</a>
+</div>
+
+<div class="small-card">
+
+<img src="gatos/gatod.jpg">
+
+<h3>Mochi</h3>
+
+<p>
+Gatita pequeña y tierna que siempre quiere jugar.
+</p>
+<a href="mochi.html">VER MÁS</a>
+</div>
+
+<div class="small-card">
+
+<img src="gatos/gatoe.jpg">
+
+<h3>Simba</h3>
+
+<p>
+Gato activo y sociable que ama convivir con las personas.
+</p>
+<a href="simba.html">VER MÁS</a>
+</div>
+
+</section>
+
+<section class="adoption">
+
+<h2>Adopción Responsable</h2>
+
+<p>
+En Neko Café buscamos que cada uno de nuestros gatos encuentre un hogar seguro y lleno de cariño. 
+Si conectas con alguno de ellos, puedes preguntar por nuestro proceso de adopción responsable.
+</p>
+
+</section>
+
+</body>
+</html>
